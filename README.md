@@ -14,8 +14,8 @@
 <td width="50%" valign="top">
 
 ### 🎮 [GameSkill](https://gameskill.dev)
-15 个浏览器可玩交互实验台 + AI 游戏开发 Agent Skill 与 5 套 Pro 商业源码包（$1.66/月起）<br>
-15 Live Browser Labs + AI Game-Dev Agent Skills & 5 Shipped Pro Kits (from $1.66/mo)
+15 个浏览器可玩交互实验台 + AI 游戏开发 Agent Skill 与 5 套 Pro 商业源码包（$6.9/月 · $49/年 · $79 买断）<br>
+15 Live Browser Labs + AI Game-Dev Agent Skills & 5 Shipped Pro Kits ($6.9/mo · $49/yr · $79 lifetime)
 
 </td>
 <td width="50%" valign="top">
