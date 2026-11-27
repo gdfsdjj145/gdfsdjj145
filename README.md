@@ -14,8 +14,8 @@
 <td width="50%" valign="top">
 
 ### 🎮 [GameSkill](https://gameskill.dev)
-游戏开发 Agent Skill 与 MCP 目录<br>
-Agent Skills & MCP servers for game development
+15 个浏览器可玩交互实验台 + AI 游戏开发 Agent Skill 与 5 套 Pro 商业源码包（$1.66/月起）<br>
+15 Live Browser Labs + AI Game-Dev Agent Skills & 5 Shipped Pro Kits (from $1.66/mo)
 
 </td>
 <td width="50%" valign="top">
@@ -52,13 +52,13 @@ Build your web application, fast
 </tr>
 </table>
 
-**其他 / Other:** [QR Template Art](https://qrtemplate-art.vercel.app) · [LogoCook](https://logocook.vercel.app) · [Awesome Kimi K3 Game 效果库](https://gdfsdjj145.github.io/awesome-kimi-k3-game/)
+**其他 / Other:** [QR Template Art](https://qrtemplate-art.vercel.app) · [LogoCook](https://logocook.vercel.app) · [Awesome Kimi K3 Game 效果库](https://gdfsdjj145.github.io/awesome-kimi-k3-game/) · [抖音 @Kajian AI（90872158385）](https://www.douyin.com/user/MS4wLjABAAAAvprPDEFPwS6EBWGZK2BcXw5i7Fid9PfNvxNFTeIFDtp4vRr7pAAUb6XUoz0nWCiO)
 
 ## 🎮 Open source · 开源项目
 
 | Repo | 简介 / Description |
 |---|---|
-| [awesome-game-skill](https://github.com/gdfsdjj145/awesome-game-skill) | 精选 AI 游戏开发 Skill / MCP / 工具合集 · Curated AI game-dev skills, MCPs & tools |
+| [awesome-game-skill](https://github.com/gdfsdjj145/awesome-game-skill) | 精选 AI 游戏开发 Skill / MCP / 15 个互动实验台开源 `SKILL.md` 合集 · Curated AI game-dev skills & 15 MIT interactive lab skills |
 | [awesome-kimi-k3-game](https://github.com/gdfsdjj145/awesome-kimi-k3-game) | Kimi K3 做的游戏效果合集 · Game effects built with Kimi K3 |
 | [content-pipeline-skill](https://github.com/gdfsdjj145/content-pipeline-skill) | 一条龙公众号内容生成 Skill · End-to-end WeChat article pipeline skill |
 | [survey-ui](https://github.com/gdfsdjj145/survey-ui) | 快速构建问卷题目的 UI 库 · UI kit for building survey questions |
