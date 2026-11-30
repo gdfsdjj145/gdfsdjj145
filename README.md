@@ -30,8 +30,8 @@ Character turnaround sheets for AI video & stories
 <td valign="top">
 
 ### ✨ [StarVeil AI](https://starveilai.com)
-让你的角色稳定出演漫画<br>
-Put your characters in comics, consistently
+6 套开源 MIT 漫画 Agent Skill（5 套纯离线：Git 更新转 4 格条漫 / 游戏过场漫画 / 0..1 拉框修气泡）+ [免登录交互实验台](https://starveilai.com/labs)<br>
+6 Open-Source MIT Comic Agent Skills (`npx skills add gdfsdjj145/starveil-comic-skill`) + [Zero-Login Labs](https://starveilai.com/labs) & Live Studio 2.0
 
 </td>
 <td valign="top">
@@ -59,6 +59,7 @@ Build your web application, fast
 | Repo | 简介 / Description |
 |---|---|
 | [awesome-game-skill](https://github.com/gdfsdjj145/awesome-game-skill) | 精选 AI 游戏开发 Skill / MCP / 15 个互动实验台开源 `SKILL.md` 合集 · Curated AI game-dev skills & 15 MIT interactive lab skills |
+| [starveil-comic-skill](https://github.com/gdfsdjj145/starveil-comic-skill) | 6 套开源 MIT 漫画 Agent Skill（5 套纯离线：分镜编排、Git 更新 4 格条漫、独立游戏过场漫画、0..1 拉框修气泡、6 语保原画翻译）· 6 MIT comic & game-cutscene agent skills (`npx skills add gdfsdjj145/starveil-comic-skill`) |
 | [awesome-kimi-k3-game](https://github.com/gdfsdjj145/awesome-kimi-k3-game) | Kimi K3 做的游戏效果合集 · Game effects built with Kimi K3 |
 | [content-pipeline-skill](https://github.com/gdfsdjj145/content-pipeline-skill) | 一条龙公众号内容生成 Skill · End-to-end WeChat article pipeline skill |
 | [survey-ui](https://github.com/gdfsdjj145/survey-ui) | 快速构建问卷题目的 UI 库 · UI kit for building survey questions |
