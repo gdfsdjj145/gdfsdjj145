@@ -21,8 +21,8 @@
 <td width="50%" valign="top">
 
 ### 🧍 [Character Turnaround](https://turnaroundsheet.com)
-角色三视图库（正 / 侧 / 背）<br>
-Character turnaround sheets for AI video & stories
+112 套 19 图一致角色三视图库 + 3 套开源 MIT 角色/视频锁脸 Skill + 远程 MCP（8 套免 Key 免费）<br>
+112 Consistent 19-Image Character Packs + 3 MIT Agent Skills (`npx skills add gdfsdjj145/character-turnaround-skill`) & [Streamable HTTP MCP](https://turnaroundsheet.com/mcp)
 
 </td>
 </tr>
@@ -60,6 +60,7 @@ Build your web application, fast
 |---|---|
 | [awesome-game-skill](https://github.com/gdfsdjj145/awesome-game-skill) | 精选 AI 游戏开发 Skill / MCP / 15 个互动实验台开源 `SKILL.md` 合集 · Curated AI game-dev skills & 15 MIT interactive lab skills |
 | [starveil-comic-skill](https://github.com/gdfsdjj145/starveil-comic-skill) | 6 套开源 MIT 漫画 Agent Skill（5 套纯离线：分镜编排、Git 更新 4 格条漫、独立游戏过场漫画、0..1 拉框修气泡、6 语保原画翻译）· 6 MIT comic & game-cutscene agent skills (`npx skills add gdfsdjj145/starveil-comic-skill`) |
+| [character-turnaround-skill](https://github.com/gdfsdjj145/character-turnaround-skill) | 3 套开源 MIT 角色三视图与 AI 视频角色锁脸 Skill（2 套纯离线）+ 112 套 19 图角色包 Streamable HTTP MCP · 3 MIT character turnaround & AI video lock skills + Official Registry MCP (`npx skills add gdfsdjj145/character-turnaround-skill`) |
 | [awesome-kimi-k3-game](https://github.com/gdfsdjj145/awesome-kimi-k3-game) | Kimi K3 做的游戏效果合集 · Game effects built with Kimi K3 |
 | [content-pipeline-skill](https://github.com/gdfsdjj145/content-pipeline-skill) | 一条龙公众号内容生成 Skill · End-to-end WeChat article pipeline skill |
 | [survey-ui](https://github.com/gdfsdjj145/survey-ui) | 快速构建问卷题目的 UI 库 · UI kit for building survey questions |
